@@ -1,0 +1,23 @@
+{
+  "items": {
+    "shipping": [
+      "a",
+      "a",
+      "tie"
+    ],
+    "returns": [
+      "b",
+      "tie"
+    ],
+    "billing": [
+      "a",
+      "b"
+    ],
+    "setup": [
+      "a",
+      "a"
+    ]
+  },
+  "draws": 2000,
+  "seed": 7
+}
